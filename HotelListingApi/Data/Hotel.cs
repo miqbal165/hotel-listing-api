@@ -1,6 +1,5 @@
 ﻿namespace HotelListingApi.Data;
 
-// models
 public class Hotel
 {
     public int Id { get; set; }
