@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "J27lL2l/9TCx/nbF5e4WW5SazdI7AarnM0hRU5IlbCg=",
+  "Source": "HotelListingApi",
+  "BasePath": "_content/HotelListingApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
